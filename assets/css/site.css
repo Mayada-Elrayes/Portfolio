@@ -31,7 +31,7 @@ a{color:inherit}
 /* Shared type */
 .h-section{font-family:var(--serif);font-weight:500;font-size:clamp(36px,4vw,56px);line-height:1.1;margin:0}
 .cap{font-size:13px;font-weight:500;line-height:1.45;color:var(--muted)}
-.tag{display:inline-block;font-size:16px;font-weight:500;color:var(--stage);background:var(--gold);padding:8px 14px;line-height:1.2;letter-spacing:.01em}
+.tag{display:inline-flex;align-items:center;width:fit-content;max-width:100%;box-sizing:border-box;white-space:nowrap;font-size:14px;font-weight:500;color:var(--stage);background:var(--gold);padding:6px 12px;line-height:1.15;letter-spacing:.01em}
 .link{text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:3px}
 .link:hover{color:var(--gold)}
 
@@ -276,7 +276,7 @@ dialog.viewer::backdrop{background:rgba(0,0,0,.8)}
 }
 @media (prefers-reduced-motion:reduce){.wi img{transition:none}.wi:hover img{transform:none}}
 
-.p-hero .tag{font-size:clamp(16px,1.3vw,19px);padding:9px 16px}
-@media (max-width:520px){.tag{font-size:14px;padding:7px 12px}}
+.p-hero .tag{font-size:clamp(14px,1.1vw,16px);padding:7px 13px}
+@media (max-width:520px){.tag{font-size:13px;padding:5px 10px}}
 .about ul.toolset{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
 .about ul.toolset li{border:1px solid var(--hairline);padding:6px 12px;font-size:14px;color:var(--ivory);margin:0}
